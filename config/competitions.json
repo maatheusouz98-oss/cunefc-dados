@@ -1,47 +1,58 @@
 [
   {
     "query": "Brasileirão Série A",
-    "contains": "brasileirao"
+    "contains": "serie a",
+    "country_name": "Brazil"
   },
   {
     "query": "Brasileirão Série B",
-    "contains": "brasileirao"
+    "contains": "serie b",
+    "country_name": "Brazil"
   },
   {
     "query": "Brasileirão Série C",
-    "contains": "brasileirao"
+    "contains": "serie c",
+    "country_name": "Brazil"
   },
   {
     "query": "Brasileirão Série D",
-    "contains": "brasileirao"
+    "contains": "serie d",
+    "country_name": "Brazil"
   },
   {
     "query": "Copa do Brasil",
-    "contains": "copa do brasil"
+    "contains": "copa do brasil",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Paulista",
-    "contains": "paulista"
+    "contains": "paulista",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Carioca",
-    "contains": "carioca"
+    "contains": "carioca",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Mineiro",
-    "contains": "mineiro"
+    "contains": "mineiro",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Gaúcho",
-    "contains": "gaucho"
+    "contains": "gaucho",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Paranaense",
-    "contains": "paranaense"
+    "contains": "paranaense",
+    "country_name": "Brazil"
   },
   {
     "query": "Campeonato Catarinense",
-    "contains": "catarinense"
+    "contains": "catarinense",
+    "country_name": "Brazil"
   },
   {
     "query": "Copa Libertadores",
@@ -57,23 +68,28 @@
   },
   {
     "query": "Premier League",
-    "contains": "premier league"
+    "contains": "premier league",
+    "country_name": "England"
   },
   {
     "query": "LaLiga",
-    "contains": "laliga"
+    "contains": "laliga",
+    "country_name": "Spain"
   },
   {
     "query": "Serie A Italy",
-    "contains": "serie a"
+    "contains": "serie a",
+    "country_name": "Italy"
   },
   {
     "query": "Bundesliga",
-    "contains": "bundesliga"
+    "contains": "bundesliga",
+    "country_name": "Germany"
   },
   {
     "query": "Ligue 1",
-    "contains": "ligue 1"
+    "contains": "ligue 1",
+    "country_name": "France"
   },
   {
     "query": "UEFA Champions League",
