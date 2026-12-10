@@ -1,0 +1,39 @@
+name: Atualizar dados SofaScore
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13,43 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: sofascore-data-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Executar scraper e gerar JSON
+        run: |
+          mkdir -p .work/data public
+          docker pull ghcr.io/tunjayoff/sofascore_scraper:3.2.0
+          docker run --rm --shm-size=1g \
+            -v "$PWD:/workspace" \
+            -w /workspace \
+            -e SOFASCORE_STORAGE__DATA_DIR=/workspace/.work/data \
+            --entrypoint python \
+            ghcr.io/tunjayoff/sofascore_scraper:3.2.0 \
+            scripts/run_scraper.py
+      - name: Publicar arquivos JSON no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/*.json
+          if git diff --cached --quiet; then
+            echo "Os dados não mudaram; nenhum commit necessário."
+          else
+            git commit -m "Atualiza dados de futebol do SofaScore"
+            git push
+          fi
