@@ -1,0 +1,114 @@
+[
+  {
+    "query": "Brasileirão Série A",
+    "contains": "brasileirao",
+    "country_code": "BR"
+  },
+  {
+    "query": "Brasileirão Série B",
+    "contains": "brasileirao",
+    "country_code": "BR"
+  },
+  {
+    "query": "Brasileirão Série C",
+    "contains": "serie c",
+    "country_code": "BR"
+  },
+  {
+    "query": "Brasileirão Série D",
+    "contains": "serie d",
+    "country_code": "BR"
+  },
+  {
+    "query": "Copa do Brasil",
+    "contains": "copa do brasil",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Paulista",
+    "contains": "paulista",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Carioca",
+    "contains": "carioca",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Mineiro",
+    "contains": "mineiro",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Gaúcho",
+    "contains": "gaucho",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Paranaense",
+    "contains": "paranaense",
+    "country_code": "BR"
+  },
+  {
+    "query": "Campeonato Catarinense",
+    "contains": "catarinense",
+    "country_code": "BR"
+  },
+  {
+    "query": "Copa Libertadores",
+    "contains": "libertadores"
+  },
+  {
+    "query": "Copa Sul-Americana",
+    "contains": "sudamericana"
+  },
+  {
+    "query": "Recopa Sul-Americana",
+    "contains": "recopa"
+  },
+  {
+    "query": "Premier League",
+    "contains": "premier league",
+    "country_code": "GB"
+  },
+  {
+    "query": "LaLiga",
+    "contains": "laliga",
+    "country_code": "ES"
+  },
+  {
+    "query": "Serie A Italy",
+    "contains": "serie a",
+    "country_code": "IT"
+  },
+  {
+    "query": "Bundesliga",
+    "contains": "bundesliga",
+    "country_code": "DE"
+  },
+  {
+    "query": "Ligue 1",
+    "contains": "ligue 1",
+    "country_code": "FR"
+  },
+  {
+    "query": "UEFA Champions League",
+    "contains": "champions league"
+  },
+  {
+    "query": "UEFA Europa League",
+    "contains": "europa league"
+  },
+  {
+    "query": "UEFA Conference League",
+    "contains": "conference league"
+  },
+  {
+    "query": "FIFA Intercontinental Cup",
+    "contains": "intercontinental cup"
+  },
+  {
+    "query": "FIFA Club World Cup",
+    "contains": "club world cup"
+  }
+]
