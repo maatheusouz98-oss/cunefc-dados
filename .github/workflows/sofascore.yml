@@ -15,6 +15,13 @@ jobs:
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
+      - name: Restaurar banco local da coleta
+        uses: actions/cache@v4
+        with:
+          path: .work/data
+          key: sofascore-store-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            sofascore-store-${{ runner.os }}-
       - name: Executar scraper e gerar JSON
         run: |
           mkdir -p .work/data public
