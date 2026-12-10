@@ -56,13 +56,13 @@ def bootstrap():
             print(f"AVISO: busca falhou para {item['query']!r}: {exc}",flush=True)
             continue
         needle=norm(item["contains"])
-        country=item.get("country_code")
+        country_name=norm(item.get("country_name",""))
         candidates=[
             hit for hit in hits
             if hit.get("kind")=="tournament"
             and needle in norm(hit.get("name",""))
             and hit.get("sport")=="football"
-            and (not country or (hit.get("category") or {}).get("country_code")==country)
+            and (not country_name or country_name in norm((hit.get("country") or {}).get("name","")))
         ]
         if not candidates:
             print(f"AVISO: competição não identificada com segurança: {item['query']}",flush=True)
